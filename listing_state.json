@@ -8069,6 +8069,11 @@
       "status": "TRADING",
       "base": "SOXXB",
       "quote": "USDT"
+    },
+    "TTWOBUSDT": {
+      "status": "TRADING",
+      "base": "TTWOB",
+      "quote": "USDT"
     }
   }
 }
