@@ -8074,6 +8074,21 @@
       "status": "TRADING",
       "base": "TTWOB",
       "quote": "USDT"
+    },
+    "TENCENTBUSDT": {
+      "status": "TRADING",
+      "base": "TENCENTB",
+      "quote": "USDT"
+    },
+    "MINIMAXBUSDT": {
+      "status": "TRADING",
+      "base": "MINIMAXB",
+      "quote": "USDT"
+    },
+    "ZHIPUBUSDT": {
+      "status": "TRADING",
+      "base": "ZHIPUB",
+      "quote": "USDT"
     }
   }
 }
