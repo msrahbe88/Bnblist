@@ -8089,6 +8089,16 @@
       "status": "TRADING",
       "base": "ZHIPUB",
       "quote": "USDT"
+    },
+    "MONUSDC": {
+      "status": "TRADING",
+      "base": "MON",
+      "quote": "USDC"
+    },
+    "MONUSDT": {
+      "status": "TRADING",
+      "base": "MON",
+      "quote": "USDT"
     }
   }
 }
