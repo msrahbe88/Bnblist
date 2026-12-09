@@ -8099,6 +8099,16 @@
       "status": "TRADING",
       "base": "MON",
       "quote": "USDT"
+    },
+    "XIAOMIBUSDT": {
+      "status": "TRADING",
+      "base": "XIAOMIB",
+      "quote": "USDT"
+    },
+    "ZHONGJIBUSDT": {
+      "status": "TRADING",
+      "base": "ZHONGJIB",
+      "quote": "USDT"
     }
   }
 }
