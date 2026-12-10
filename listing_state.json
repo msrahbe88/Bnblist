@@ -8109,6 +8109,11 @@
       "status": "TRADING",
       "base": "ZHONGJIB",
       "quote": "USDT"
+    },
+    "COSTBUSDT": {
+      "status": "TRADING",
+      "base": "COSTB",
+      "quote": "USDT"
     }
   }
 }
