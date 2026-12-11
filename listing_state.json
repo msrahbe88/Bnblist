@@ -7861,7 +7861,7 @@
       "quote": "USDT"
     },
     "CYPHBUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "CYPHB",
       "quote": "USDT"
     },
