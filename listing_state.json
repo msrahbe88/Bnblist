@@ -5526,7 +5526,7 @@
       "quote": "USDT"
     },
     "PNUTUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "PNUT",
       "quote": "USDT"
     },
@@ -5551,7 +5551,7 @@
       "quote": "BTC"
     },
     "PNUTUSDC": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "PNUT",
       "quote": "USDC"
     },
@@ -8124,6 +8124,21 @@
       "status": "TRADING",
       "base": "PREDICT",
       "quote": "USDC"
+    },
+    "BYDBUSDT": {
+      "status": "TRADING",
+      "base": "BYDB",
+      "quote": "USDT"
+    },
+    "GIGADEVBUSDT": {
+      "status": "TRADING",
+      "base": "GIGADEVB",
+      "quote": "USDT"
+    },
+    "POPMARTBUSDT": {
+      "status": "TRADING",
+      "base": "POPMARTB",
+      "quote": "USDT"
     }
   }
 }
