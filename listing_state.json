@@ -3766,7 +3766,7 @@
       "quote": "BTC"
     },
     "MOVRUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "MOVR",
       "quote": "USDT"
     },
@@ -4041,7 +4041,7 @@
       "quote": "BTC"
     },
     "GLMRUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "GLMR",
       "quote": "USDT"
     },
@@ -4386,7 +4386,7 @@
       "quote": "USDT"
     },
     "GNSUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "GNS",
       "quote": "USDT"
     },
@@ -5936,7 +5936,7 @@
       "quote": "BTC"
     },
     "HEIUSDT": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "HEI",
       "quote": "USDT"
     },
@@ -5946,7 +5946,7 @@
       "quote": "USDC"
     },
     "HEIUSDC": {
-      "status": "TRADING",
+      "status": "BREAK",
       "base": "HEI",
       "quote": "USDC"
     },
