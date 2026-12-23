@@ -8139,6 +8139,21 @@
       "status": "TRADING",
       "base": "POPMARTB",
       "quote": "USDT"
+    },
+    "KUAISHOUBUSDT": {
+      "status": "TRADING",
+      "base": "KUAISHOUB",
+      "quote": "USDT"
+    },
+    "MEITUANBUSDT": {
+      "status": "TRADING",
+      "base": "MEITUANB",
+      "quote": "USDT"
+    },
+    "NVDLBUSDT": {
+      "status": "TRADING",
+      "base": "NVDLB",
+      "quote": "USDT"
     }
   }
 }
